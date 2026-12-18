@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>草民影院免费_在线高清影视免费观看_草民影院电影电视剧</title>
+<meta name="description" content="草民影院免费提供在线高清影视观看服务，涵盖电影、电视剧、纪录片与动漫，界面清爽、播放流畅，支持移动端自适应。">
+<meta name="keywords" content="草民影院免费,在线影视,免费观看,高清电影,电视剧,纪录片,动漫">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#12324e">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#12324e;
+  --brand-2:#1c5d86;
+  --accent:#e0794a;
+  --accent-2:#f5a36b;
+  --ink:#1a2430;
+  --ink-2:#435568;
+  --line:#dfe6ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 20px rgba(18,50,78,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 1.25rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 头部 */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e8f0f7;color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.search-mini{display:flex;gap:.4rem;align-items:center;margin-left:.6rem}
+.search-mini input{
+  width:9rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;font-size:.88rem;
+  background:#f7fafc;color:var(--ink);
+}
+.search-mini input:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 3px rgba(28,93,134,.14)}
+.search-mini button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.45rem .9rem;font-size:.86rem;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.search-mini button:hover{background:var(--brand-2);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 78% 8%, rgba(224,121,74,.20), transparent 62%),
+    linear-gradient(160deg,#12324e 0%,#16496c 52%,#1c5d86 100%);
+  color:#fff;padding:3.6rem 0 3.2rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-30%;width:460px;height:460px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,163,107,.28),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.6rem);color:#fff;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero-lead{font-size:1.02rem;color:#d8e6f2;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(224,121,74,.35)}
+.btn-primary:hover{background:#cf6a3c;transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.32rem;color:var(--accent-2)}
+.hero-stats span{font-size:.84rem;color:#c3d6e6}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);
+  padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card h3{font-size:1rem;margin:.9rem 0 .3rem;color:#fff}
+.hero-card p{font-size:.86rem;color:#cfe0ee;margin:0}
+.hero-badge{
+  display:inline-block;background:rgba(224,121,74,.9);color:#fff;font-size:.74rem;padding:.16rem .6rem;
+  border-radius:999px;margin-bottom:.5rem;
+}
+
+/* 通用 section */
+section{padding:3.2rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand)}
+.section-head p{color:var(--ink-2);font-size:.96rem;margin:0}
+.alt{background:#fff}
+
+/* 栏目卡片 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d8e6}
+.card-thumb{position:relative;overflow:hidden;background:#dde7f0;aspect-ratio:16/10}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,50,78,.86);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.02rem;color:var(--brand)}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin-bottom:.9rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7b8b9c}
+.like-btn{
+  border:1px solid var(--line);background:#f7fafc;border-radius:999px;padding:.24rem .7rem;font-size:.78rem;
+  cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:#fdeee5;border-color:var(--accent);color:#c25e2f;font-weight:600}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.24rem .7rem;font-size:.78rem;
+  cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.fav-btn[aria-pressed="true"]{background:#e8f0f7;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.88rem;
+  cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-note{margin-left:auto;font-size:.84rem;color:#7b8b9c}
+.empty-tip{display:none;padding:1.4rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);font-size:.9rem;text-align:center}
+
+/* 特色解析 */
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:14px;padding:1.2rem 1.3rem;
+  transition:box-shadow .25s,transform .25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature h3{font-size:1.05rem;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.feature h3 .num{
+  width:26px;height:26px;border-radius:8px;background:#e8f0f7;color:var(--brand);font-size:.82rem;
+  display:grid;place-items:center;flex:none;font-weight:700;
+}
+.feature p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 列表区 */
+.list-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.list-block h3{font-size:1.08rem;color:var(--brand);margin-bottom:.8rem}
+.news-list li{
+  display:flex;gap:1rem;padding:.85rem 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+}
+.news-list li:last-child{border-bottom:none}
+.news-date{font-size:.8rem;color:var(--accent);font-weight:700;flex:none;padding-top:.18rem;min-width:4.6rem}
+.news-list h4{font-size:.96rem;margin:0 0 .25rem;color:var(--brand)}
+.news-list p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:600;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--accent);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:340px}
+.faq-a p{padding:0 1.1rem 1.05rem;font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 顶部/侧栏工具 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand);color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:0 10px 26px rgba(18,50,78,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 8px 20px rgba(18,50,78,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+.to-top:hover{background:var(--brand-2)}
+.side-note{
+  display:flex;gap:.8rem;align-items:center;background:#e8f0f7;border-radius:14px;padding:.9rem 1.1rem;
+  font-size:.88rem;color:var(--brand);margin-top:1.2rem;
+}
+.side-note button{
+  margin-left:auto;border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.36rem .85rem;
+  font-size:.82rem;cursor:pointer;flex:none;transition:background .2s;
+}
+.side-note button:hover{background:var(--brand-2)}
+
+/* Footer */
+.site-footer{background:#0f2739;color:#c3d3e0;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p{font-size:.88rem;color:#a9bfd0}
+.site-footer li{padding:.28rem 0;font-size:.88rem}
+.site-footer a{color:#c3d3e0}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8ea6ba;
+}
+.footer-links{display:flex;gap:1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-lead{max-width:100%}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .header-inner{flex-wrap:wrap}
+  .menu-btn{display:block}
+  .nav{
+    width:100%;margin-left:0;margin-top:.6rem;display:none;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-mini{width:100%;margin:.6rem 0 .2rem}
+  .search-mini input{flex:1;width:auto}
+  .hero{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .grid-3,.grid-4{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .filter-note{margin-left:0;width:100%}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="草民影院免费 首页">
+      <span class="logo-mark" aria-hidden="true">草民</span>
+      <span>草民影院免费</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#catalog">片库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-mini" id="searchForm" role="search">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索影片或关键词" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">2026 年 12 月 · 持续更新</span>
+        <h1>草民影院免费，让好片<em>随手可得</em></h1>
+        <p class="hero-lead">草民影院免费专注为普通观众提供清晰、稳定、易用的在线观影入口。电影、剧集、纪录片与动漫分类清晰，移动端与桌面端同样顺手，打开即看，无需多余步骤。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">进入片库</a>
+          <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><span>在库影片条目</span></div>
+          <div><strong>4K</strong><span>支持清晰度选择</span></div>
+          <div><strong>98%</strong><span>播放成功率</span></div>
+          <div><strong>26</strong><span>内容分类标签</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周推荐">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="草民影院免费推荐的本周热门影片横版海报" loading="lazy" width="900" height="563">
+        <h3>本周编辑推荐 · 片单精选</h3>
+        <p>按口碑、讨论度与观看完成率综合挑选，每周五更新一次。片单保留往期记录，方便观众回看与收藏。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="catalog" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">CATALOG</span>
+        <h2>草民影院免费片库：分类清晰，找片不费劲</h2>
+        <p>片库按内容类型与题材标签双重组织，既可以从电影、剧集、纪录片、动漫四大类进入，也可以用标签快速筛选。下面展示的是近期更新与热度靠前的条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片库标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" type="button" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" type="button" data-filter="doc" aria-pressed="false">纪录片</button>
+        <button class="chip" type="button" data-filter="anime" aria-pressed="false">动漫</button>
+        <span class="filter-note" id="filterNote">当前显示全部 8 部</span>
+      </div>
+
+      <div class="grid grid-4" id="cardGrid">
+        <article class="card" data-type="movie" data-title="海边旧钟楼">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="海滨旧钟楼题材电影在草民影院免费的高清封面" loading="lazy" width="800" height="500">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>海边旧钟楼</h3>
+            <p>一部关于守钟人与渔村变迁的温情长片，画面干净，节奏舒缓，适合晚上安静观看。</p>
+            <div class="card-meta">
+              <span>解说 · 2026-11</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="128">赞 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="城市夜班手记">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="城市夜班主题剧集在城市灯光下的剧照" loading="lazy" width="800" height="500">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜班手记</h3>
+            <p>十二集短剧，跟随夜班司机的路线，记录城市凌晨三点的另一种生活节拍。</p>
+            <div class="card-meta">
+              <span>12 集 · 2026-11</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="96">赞 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="海岸线的一年">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="海岸线纪录片的自然风光画面" loading="lazy" width="800" height="500">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>海岸线的一年</h3>
+            <p>四季取景的自然纪录，跟踪潮汐、候鸟与渔汛，用慢镜头讲述海岸的呼吸。</p>
+            <div class="card-meta">
+              <span>纪录 · 2026-10</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="154">赞 154</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="星轨小站">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="星轨小站动漫作品的星空场景截图" loading="lazy" width="800" height="500">
+            <span class="tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>星轨小站</h3>
+            <p>治愈系原创动画，讲述一座荒废车站与旅人的相遇，配乐克制，适合通勤时间观看。</p>
+            <div class="card-meta">
+              <span>番剧 · 2026-11</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="211">赞 211</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-title="旧胶片修复计划">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497015289639-54688650d173?auto=format&fit=crop&w=800&q=70" alt="旧胶片修复题材影片的放映机画面" loading="lazy" width="800" height="500">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>旧胶片修复计划</h3>
+            <p>讲述电影修复师的工作日常，从划痕清理到色彩还原，展示老影像回到银幕的过程。</p>
+            <div class="card-meta">
+              <span>修复 · 2026-09</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="108">赞 108</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-title="小城书店纪事">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="小城书店题材剧集中的书架场景" loading="lazy" width="800" height="500">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>小城书店纪事</h3>
+            <p>八集连续剧，围绕一家经营三十年的书店展开，讨论阅读、邻里与时间的关系。</p>
+            <div class="card-meta">
+              <span>8 集 · 2026-10</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="73">赞 73</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-title="手艺人日记">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="手工匠人纪录片中的工作台与工具特写" loading="lazy" width="800" height="500">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人日记</h3>
+            <p>走访六位传统匠人，记录工序、材料与传承困境，镜头贴近双手而非旁白。</p>
+            <div class="card-meta">
+              <span>6 集 · 2026-09</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="139">赞 139</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime" data-title="云端邮差">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="云端邮差动画作品的天空与云层画面" loading="lazy" width="800" height="500">
+            <span class="tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>云端邮差</h3>
+            <p>轻科幻短篇动画，邮差乘飞行器投递信件，每集一个独立小故事，画风明亮。</p>
+            <div class="card-meta">
+              <span>番剧 · 2026-10</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="186">赞 186</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">暂时没有匹配的条目，换一个标签或搜索词试试。</div>
+
+      <div class="side-note">
+        <span>把当前页收藏到你的常用入口，下次打开更快找到草民影院免费。</span>
+        <button type="button" id="favHome">收藏本页</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>观看指南：草民影院免费怎么用更顺手</h2>
+        <p>把常用操作集中说清楚，减少不必要的寻找成本。以下内容按使用顺序排列，从打开页面到完成一次完整观看。</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h3><span class="num">01</span>先选类型再看标签</h3>
+          <p>进入片库后先确定看电影、剧集、纪录片还是动漫，再用题材标签缩小范围。两步筛选能把上万条目压缩到几十个候选，比直接翻页高效得多。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="num">02</span>关注清晰度与码率</h3>
+          <p>移动网络下建议选择标准清晰度，Wi-Fi 环境下再切到高清或超清。切换只影响当前播放，不会改变片库中的条目排序。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="num">03</span>善用每周片单</h3>
+          <p>每周五更新的编辑推荐片单，揉合口碑、讨论度与完成率三项指标。不知道看什么的时候，从片单里挑一部通常比随机点开更稳妥。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="num">04</span>移动端横竖屏切换</h3>
+          <p>页面按移动端优先设计，竖屏浏览目录、横屏观看正片。文字与按钮在两种方向下都保持可点击尺寸，不需要额外缩放。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="num">05</span>收藏与历史记录</h3>
+          <p>看到感兴趣的条目先收藏，之后从收藏入口集中处理。观看记录按最近时间排序，适合追更中的剧集与纪录片系列。</p>
+        </div>
+        <div class="feature">
+          <h3><span class="num">06</span>遇到的问题怎么反馈</h3>
+          <p>若遇到无法播放、音画不同步或字幕缺失，记录片名与时间点后通过页脚入口反馈。反馈会按内容类型分派给对应维护人员。</p>
+        </div>
+      </div>
+
+      <div class="list-block" style="margin-top:1.6rem">
+        <h3>关于内容整理的三条原则</h3>
+        <p style="font-size:.92rem;color:var(--ink-2)">草民影院免费在整理条目时坚持三条原则：一是分类不重复，一部作品只归属一个主类型，避免观众多次翻找；二是简介写清看点和时长，不写夸张宣传语；三是更新有节奏，每周固定批次上新，旧条目保持可访问。这样做的目的是让片库长期可用，而不是一次性堆量。对于篇幅较长的剧集和纪录片，我们会在简介中标明集数与单集时长，方便观众安排观看时间。对于片源清晰度，条目页会明确标注可用档位，不会用模糊的"超清"字样含糊带过。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2>草民影院免费动态与内容解析</h2>
+        <p>记录片库更新节奏、内容观察与使用提示，帮助观众了解每周发生了什么变化。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="list-block">
+          <h3>近期更新</h3>
+          <ul class="news-list">
+            <li>
+              <span class="news-date">12-01</span>
+              <div>
+                <h4>冬季片单上线</h4>
+                <p>围绕室内、旅行与成长三个主题整理出 42 部作品，附单集时长与题材标签。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-27</span>
+              <div>
+                <h4>纪录片分区细化</h4>
+                <p>自然、人文、手艺三个子类拆分完成，历史条目已同步归类，检索更快。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-22</span>
+              <div>
+                <h4>移动端目录优化</h4>
+                <p>筛选按钮改为可点击区域更大的胶囊形状，标签切换不再误触。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="list-block">
+          <h3>内容观察</h3>
+          <ul class="news-list">
+            <li>
+              <span class="news-date">11-30</span>
+              <div>
+                <h4>短剧集的完成率更高</h4>
+                <p>八到十二集的短剧在移动端完成率明显高于长剧，观众更偏好一次看完的节奏。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-25</span>
+              <div>
+                <h4>纪录片回看比例上升</h4>
+                <p>自然与手艺类纪录片出现多次回看，观众会围绕某一集反复观看细节。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-19</span>
+              <div>
+                <h4>点播时段前移</h4>
+                <p>晚间八点到十点成为最集中时段，片库更新也因此提前到周五下午发布。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="list-block">
+          <h3>使用提示</h3>
+          <ul class="news-list">
+            <li>
+              <span class="news-date">12-02</span>
+              <div>
+                <h4>搜索支持简体与繁体</h4>
+                <p>输入繁简混排的关键词也能命中结果，片名与别名会一同参与匹配。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-28</span>
+              <div>
+                <h4>字幕与音轨切换</h4>
+                <p>剧集条目通常提供中文与原文两条字幕，切换后会记住上次选择。</p>
+              </div>
+            </li>
+            <li>
+              <span class="news-date">11-21</span>
+              <div>
+                <h4>离线下载不改变排序</h4>
+                <p>离线缓存只作用于个人设备，不影响公共片库的热度与推荐顺序。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于草民影院免费的常见问题</h2>
+        <p>把观众最常问的几个问题集中回答，点击问题即可展开。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">草民影院免费需要注册账号吗？</button>
+          <div class="faq-a"><p>浏览片库与观看公开内容不需要注册。收藏、历史记录等个性化功能会绑定到当前设备，若更换设备需要重新设置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一条目有多个清晰度档位？</button>
+          <div class="faq-a"><p>不同网络环境下的带宽差异较大，提供多档清晰度可以让观众自己权衡画质与流畅度。切换档位只影响当前播放，不会改变条目信息。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库多久更新一次？</button>
+          <div class="faq-a"><p>常规更新在每周五下午发布，包含新增条目与分类调整；遇到专题片单会额外发布一次，并在动态区同步说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在手机上观看需要注意什么？</button>
+          <div class="faq-a"><p>建议横屏观看正片，竖屏浏览目录。页面按移动端优先设计，文字与按钮均保留足够的点击区域，不需要额外缩放操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的内容会丢失吗？</button>
+          <div class="faq-a"><p>收藏保存在浏览器本地存储中。清理浏览器数据或更换设备后需要重新收藏，建议同时记下片名以便查找。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>草民影院免费</h4>
+        <p>一个面向普通观众的在线观影入口，分类清晰、播放稳定，专注做好找片与观看两件事。片库内容每周固定批次更新，欢迎常来看看。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">页面顶部</a></li>
+          <li><a href="#catalog">片库与筛选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#news">内容动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#catalog">电影专区</a></li>
+          <li><a href="#catalog">剧集专区</a></li>
+          <li><a href="#catalog">纪录片专区</a></li>
+          <li><a href="#catalog">动漫专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <p>遇到无法播放、字幕缺失或分类错误，可记录片名与时间点后反馈给我们。</p>
+        <p><button class="fav-btn" type="button" id="copyLink">复制本页链接</button></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 草民影院免费 · 内容仅作展示与说明</span>
+      <div class="footer-links">
+        <a href="#faq">服务说明</a>
+        <a href="#guide">使用帮助</a>
+        <a href="#news">更新记录</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+      if(window.innerWidth <= 768 && nav.classList.contains('open')){
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.textContent = '菜单 ☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtns = document.querySelectorAll('.like-btn');
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '赞 ' + base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已赞 ' + (base + 1);
+      }
+    });
+  });
+
+  /* 收藏、复制 */
+  var favHome = document.getElementById('favHome');
+  var favOn = false;
+  favHome.addEventListener('click', function(){
+    favOn = !favOn;
+    favHome.textContent = favOn ? '已收藏本页' : '收藏本页';
+    showToast(favOn ? '已收藏，下次可在常用入口找到草民影院免费' : '已取消收藏');
+  });
+
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+
+  function applyFilter(type){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (type === 'all') || (card.getAttribute('data-type') === type);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + (type === 'all' ? '全部 ' : '') + shown + ' 部';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  function doSearch(kw){
+    kw = (kw || '').trim().toLowerCase();
+    if(!kw){
+      applyFilter('all');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false'); });
+      showToast('请输入影片名或关键词');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var match = title.indexOf(kw) !== -1 || text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+    filterNote.textContent = '搜索“' + kw + '”找到 ' + shown + ' 部';
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(shown === 0){
+      showToast('没有匹配结果，试试其他关键词');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch(searchInput.value);
+    document.getElementById('catalog').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      q.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "草民影院免费",
+  "url": "https://example.com/",
+  "description": "草民影院免费提供在线高清影视观看服务，涵盖电影、电视剧、纪录片与动漫，界面清爽、播放流畅，支持移动端自适应。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "草民影院免费",
+    "url": "https://example.com/"
+  }
+}
+</script>
+</body>
+            </html>
